@@ -1,0 +1,7 @@
+.DS_Store
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.json
+__pycache__/
+test/lua-ljsqlite3/
