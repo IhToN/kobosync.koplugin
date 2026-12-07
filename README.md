@@ -15,7 +15,8 @@ and the new reading to Kobo's database. Kobo shows it after its next restart.
 
 ## Installation
 
-- Copy this folder to `.adds/koreader/plugins/kobosync.koplugin` on the device.
+- Download `kobosync.koplugin.zip` from the [latest release](https://github.com/IhToN/kobosync.koplugin/releases/latest) and unzip it.
+- Copy the `kobosync.koplugin` folder to `.adds/koreader/plugins/` on the device.
 - Restart KOReader. The menu is in Tools → More tools → Kobo sync.
 
 Back up `.kobo/KoboReader.sqlite` first. This plugin writes to it.
